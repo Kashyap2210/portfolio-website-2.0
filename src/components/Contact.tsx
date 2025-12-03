@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, Send } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 
 export default function Contact() {
