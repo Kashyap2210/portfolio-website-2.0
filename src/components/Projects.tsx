@@ -86,9 +86,9 @@ export default function Projects() {
                       {project.category === "personal" && (
                         <User className="text-amber-400" size={20} />
                       )}
-                      {project.category === "github" && (
+                      {/* {project.category === "github" && (
                         <Github className="text-purple-400" size={20} />
-                      )}
+                      )} */}
                       <span className="text-xs text-gray-500 uppercase tracking-wider">
                         {project.category}
                       </span>
