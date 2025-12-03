@@ -1,4 +1,9 @@
-import { Project, Experience, Skill, SocialLink } from "../../types/portfolio";
+import type {
+  Experience,
+  Project,
+  Skill,
+  SocialLink,
+} from "../../types/portfolio";
 
 export const skills: Skill[] = [
   {
@@ -132,8 +137,8 @@ export const socialLinks: SocialLink[] = [
     icon: "Github",
   },
   {
+    url: "https://www.linkedin.com/in/kashyapsolanki2210/",
     name: "LinkedIn",
-    url: "https://linkedin.com/in/kashyap-solanki",
     icon: "Linkedin",
   },
   {
