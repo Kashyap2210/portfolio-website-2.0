@@ -1,10 +1,10 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { socialLinks } from "../data/portfolioData";
 
 const iconMap = {
   Github,
   Linkedin,
-  Mail,
+  // Mail,
 };
 
 export default function Hero() {

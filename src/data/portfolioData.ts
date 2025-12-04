@@ -141,11 +141,11 @@ export const socialLinks: SocialLink[] = [
     name: "LinkedIn",
     icon: "Linkedin",
   },
-  {
-    name: "Email",
-    url: "mailto:kash.cdac@gmail.com",
-    icon: "Mail",
-  },
+  // {
+  //   name: "Email",
+  //   url: "mailto:kash.cdac@gmail.com",
+  //   icon: "Mail",
+  // },
 ];
 
 export const aboutText = `Backend Developer with 14 months of professional experience designing and optimizing REST APIs using NestJS, Node.js, TypeScript, MySQL, and TypeORM. At Bellex, I've delivered production-grade modules across 3 major projects, reducing code duplication by 40% and improving SQL query performance.
