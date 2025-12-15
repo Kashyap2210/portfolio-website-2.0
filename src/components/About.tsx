@@ -1,11 +1,12 @@
 import { Code2, Database, Server } from "lucide-react";
+import type { IHighlightDetails } from "../../types/portfolio";
 import { aboutText } from "../data/portfolioData";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 
 export default function About() {
   const { ref, isVisible } = useIntersectionObserver();
 
-  const highlights = [
+  const highlights: IHighlightDetails[] = [
     {
       icon: Server,
       title: "Backend Architecture",

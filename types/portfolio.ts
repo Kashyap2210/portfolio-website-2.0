@@ -1,3 +1,5 @@
+import type { LucideIcon } from "lucide-react";
+
 export interface Project {
   id: string;
   title: string;
@@ -27,4 +29,23 @@ export interface SocialLink {
   name: string;
   url: string;
   icon: string;
+}
+
+export interface IHighlightDetails {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+}
+
+export interface IContactInfo {
+  icon: LucideIcon;
+  label: string;
+  value: string;
+  link: string | null;
+}
+
+export interface ICategory {
+  id: string;
+  label: string;
+  icon: LucideIcon | null;
 }

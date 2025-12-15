@@ -1,6 +1,5 @@
-import { Heart } from 'lucide-react';
+import { Github, Heart, Linkedin, Mail } from 'lucide-react';
 import { socialLinks } from '../data/portfolioData';
-import { Github, Linkedin, Mail } from 'lucide-react';
 
 const iconMap = {
   Github,

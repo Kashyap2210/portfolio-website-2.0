@@ -1,14 +1,14 @@
-import { useState } from "react";
 import {
-  ExternalLink,
-  CheckCircle2,
   Briefcase,
-  User,
+  CheckCircle2,
+  ExternalLink,
   Github,
+  User,
 } from "lucide-react";
+import { useState } from "react";
+import type { ICategory, Project } from "../../types/portfolio";
 import { projects } from "../data/portfolioData";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
-import type { Project } from "../../types/portfolio";
 
 export default function Projects() {
   const { ref, isVisible } = useIntersectionObserver();
@@ -19,12 +19,12 @@ export default function Projects() {
   const filteredProjects =
     filter === "all" ? projects : projects.filter((p) => p.category === filter);
 
-  const categories = [
+  const categories: ICategory[] = [
     { id: "all", label: "All Projects", icon: null },
     { id: "professional", label: "Professional", icon: Briefcase },
     { id: "personal", label: "Personal", icon: User },
     { id: "github", label: "GitHub", icon: Github },
-  ] as const;
+  ];
 
   return (
     <section id="projects" className="py-20 relative overflow-hidden">

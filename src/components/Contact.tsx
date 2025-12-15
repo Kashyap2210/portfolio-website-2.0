@@ -1,10 +1,11 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import type { IContactInfo } from "../../types/portfolio";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 
 export default function Contact() {
   const { ref, isVisible } = useIntersectionObserver();
 
-  const contactInfo = [
+  const contactInfo: IContactInfo[] = [
     {
       icon: Mail,
       label: "Email",
