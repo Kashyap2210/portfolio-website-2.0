@@ -1,10 +1,4 @@
-import {
-  Briefcase,
-  CheckCircle2,
-  ExternalLink,
-  Github,
-  User,
-} from "lucide-react";
+import { Briefcase, CheckCircle2, ExternalLink, User } from "lucide-react";
 import { useState } from "react";
 import type { ICategory, Project } from "../../types/portfolio";
 import { projects } from "../data/portfolioData";
@@ -12,9 +6,9 @@ import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 
 export default function Projects() {
   const { ref, isVisible } = useIntersectionObserver();
-  const [filter, setFilter] = useState<
-    "all" | "professional" | "personal" | "github"
-  >("all");
+  const [filter, setFilter] = useState<"all" | "professional" | "personal">(
+    "all"
+  );
 
   const filteredProjects =
     filter === "all" ? projects : projects.filter((p) => p.category === filter);
@@ -23,7 +17,7 @@ export default function Projects() {
     { id: "all", label: "All Projects", icon: null },
     { id: "professional", label: "Professional", icon: Briefcase },
     { id: "personal", label: "Personal", icon: User },
-    { id: "github", label: "GitHub", icon: Github },
+    // { id: "github", label: "GitHub", icon: Github },
   ];
 
   return (

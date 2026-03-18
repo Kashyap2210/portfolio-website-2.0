@@ -83,7 +83,7 @@ export default function About() {
             <div className="mt-12 bg-gradient-to-r from-purple-900/30 to-amber-900/20 backdrop-blur-sm border border-purple-500/20 rounded-xl p-6 text-center">
               <p className="text-gray-300 text-lg">
                 <span className="text-amber-400 font-bold text-2xl">
-                  14 months
+                  1.5 years
                 </span>{" "}
                 of professional experience
                 <span className="mx-4">•</span>
