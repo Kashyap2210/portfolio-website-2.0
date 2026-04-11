@@ -1,6 +1,6 @@
 import { Code2, Database, Server } from "lucide-react";
 import type { IHighlightDetails } from "../../types/portfolio";
-import { aboutText } from "../data/portfolioData";
+import { aboutText, totalItExperience } from "../data/portfolioData";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 
 export default function About() {
@@ -83,7 +83,7 @@ export default function About() {
             <div className="mt-12 bg-gradient-to-r from-purple-900/30 to-amber-900/20 backdrop-blur-sm border border-purple-500/20 rounded-xl p-6 text-center">
               <p className="text-gray-300 text-lg">
                 <span className="text-amber-400 font-bold text-2xl">
-                  1.5 years
+                  {totalItExperience}
                 </span>{" "}
                 of professional experience
                 <span className="mx-4">•</span>
