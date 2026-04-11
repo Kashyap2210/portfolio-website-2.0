@@ -148,7 +148,7 @@ export const socialLinks: SocialLink[] = [
   // },
 ];
 
-export const aboutText = `Software Engineer with 1.5 years of professional experience designing and optimizing REST APIs using NestJS, Node.js, TypeScript, MySQL, and TypeORM. At Bellex, I've delivered production-grade modules across 3 major projects, reducing code duplication by 40% and improving SQL query performance.
+export const aboutText = `Software Engineer with 1.7 years of professional experience designing and optimizing REST APIs using NestJS, Node.js, TypeScript, MySQL, and TypeORM. At Bellex, I've delivered production-grade modules across 3 major projects, reducing code duplication by 40% and improving SQL query performance.
 
 I specialize in backend architecture, database optimization, and third-party API integrations. My expertise lies in creating scalable, maintainable solutions using modern design patterns like RegistryService and Generic TypeScript implementations.
 
